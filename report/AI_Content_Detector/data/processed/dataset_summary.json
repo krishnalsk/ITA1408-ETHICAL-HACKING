@@ -1,0 +1,23 @@
+{
+  "dataset_source": "dmitva/human_ai_generated_text",
+  "total_deduplicated": 2400,
+  "train_count": 1680,
+  "val_count": 360,
+  "test_count": 360,
+  "train_label_counts": {
+    "1": 840,
+    "0": 840
+  },
+  "val_label_counts": {
+    "0": 180,
+    "1": 180
+  },
+  "test_label_counts": {
+    "0": 180,
+    "1": 180
+  },
+  "overlap_hashes_train_val": 0,
+  "overlap_hashes_train_test": 0,
+  "overlap_hashes_val_test": 0,
+  "overlap_pair_ids": 0
+}
